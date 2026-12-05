@@ -1,0 +1,61 @@
+---
+import { sites } from "./site-urls";
+import GithubIcon from "./icons/github.astro";
+import LinkedinIcon from "./icons/linkedin.astro";
+import XIcon from "./icons/x.astro";
+import PortfolioIcon from "./icons/portfolio.astro";
+import OpenBookIcon from "./icons/open-book.astro";
+    const links = {
+        github: "https://github.com/Melbourneandrew",
+        linkedin: "https://www.linkedin.com/in/melbourneandrew/",
+        twitter: "https://x.com/melbourneandrew",
+        devpost: "https://devpost.com/Melbourneandrew",
+        huggingface: "https://huggingface.co/M3LBY",
+        portfolio: sites.portfolio,
+        reading: sites.reading,
+    };
+
+---
+        <div class="flex flex-row gap-4 mb-[30px] w-fit mx-auto">
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-row gap-1"
+                href={links.github}
+            >
+                <GithubIcon /> Github
+            </a>
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-row gap-1"
+                href={links.linkedin}
+            >
+                <LinkedinIcon /> LinkedIn
+            </a>
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-row gap-1"
+                href={links.twitter}
+            >
+                <XIcon /> Twitter
+            </a>
+
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-row gap-1"
+                href={links.portfolio}
+            >
+                <PortfolioIcon /> Portfolio
+            </a>
+            <a
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-row gap-1"
+                href={links.reading}
+            >
+                <OpenBookIcon /> Reading
+            </a>
+        </div>
