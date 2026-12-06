@@ -5,7 +5,6 @@ date: "3/8/2026"
 slug: "giving-cursor-cloud-agent-aws-access-with-iam-roles-anywhere"
 image: "https://imagedelivery.net/tQa_QONPmkASFny9ZSDT4A/23d910ca-cbb8-4267-c81a-1a613e708f00/public"
 ---
-
 ![cursor logo, aws logo, iam logo](https://imagedelivery.net/tQa_QONPmkASFny9ZSDT4A/23d910ca-cbb8-4267-c81a-1a613e708f00/public)
 
 Recently, the 8090 Software Factory team has been investing in [harness engineering](https://openai.com/index/harness-engineering/) to automate more of our development process. Cursor's [Cloud Agent](https://cursor.com/docs/background-agent) is a core part of that: isolated VMs we can spin up to continuously build features, fix bugs, resolve CI failures, and pay down technical debt.
