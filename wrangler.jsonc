@@ -1,0 +1,13 @@
+{
+  "name": "melbourneandrew-blog",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    {
+      "pattern": "blog.melbourneandrew.com",
+      "custom_domain": true
+    }
+  ]
+}

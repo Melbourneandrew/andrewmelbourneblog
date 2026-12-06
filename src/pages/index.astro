@@ -1,0 +1,18 @@
+---
+import Page from "../Page.astro";
+import Socials from "../Socials.astro";
+import { posts } from "../posts";
+---
+<Page title="Andrew Melbourne's Blog" description="Andrew Melbourne's development blog">
+  <main class="container mx-auto px-4">
+    <div class="sticky top-0 bg-base-100 py-8 z-10"><div class="text-center">
+      <h1 class="text-4xl font-bold mb-4">Andrew Melbourne's Blog</h1><Socials />
+    </div></div>
+    <div class="flex flex-col items-center gap-6 mb-12">{posts.map(({frontmatter:p},i) =>
+      <><a href={'/blog/post/'+p.slug+'/'} class="post-card w-full max-w-2xl p-6 hover:bg-gray-100 transition-colors duration-200 rounded-lg cursor-pointer no-underline">
+        <div class="flex flex-col gap-2"><div class="flex items-center justify-between">
+          <h2 class="text-2xl font-semibold">{p.title}</h2><span class="text-gray-400 text-sm">{p.date}</span>
+        </div><p class="text-gray-600">{p.description}</p></div>
+      </a>{i < posts.length-1 && <div class="h-[1px] w-full max-w-2xl bg-gray-200"></div>}</>)}</div>
+  </main>
+</Page>

@@ -1,19 +1,7 @@
-# Andrew Melbourne's Blog
+# Development blog
 
-A small Next.js blog.
+[Visit the site](https://blog.melbourneandrew.com). Edit Markdown and front matter in `src/posts/`. Preserve the slug for existing links. Published post bodies were copied from a verified snapshot of the production SQLite database. The legacy browser editor is retired. Only public content belongs in this repository.
 
-## Architecture
+## Verify and deploy
 
-- Next.js serves the website and admin pages.
-- SQLite stores posts and the admin login locally.
-- PM2 keeps the app running on the server.
-
-## Run locally
-
-```bash
-cp .env.template .env
-npm install
-npm run dev
-```
-
-Set `BLOG_SESSION_SECRET` to a random value of at least 32 characters. SQLite creates `data/blog.db` automatically.
+Use Node 22.23.4 or later. Run `npm ci` and `npm run verify`. Run `npm run preview` to inspect the static build locally. Open a pull request and wait for the verification job. After merging, check out the exact `origin/main` revision in a clean worktree, repeat verification, then run `npx wrangler deploy --message="$(git rev-parse HEAD)"`. The checked-in Cloudflare configuration publishes only this site. Verify the production HTTPS page and affected links. Preserve the previous Worker version for rollback with `npx wrangler rollback <version>`.
